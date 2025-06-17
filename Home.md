@@ -1,4 +1,4 @@
-# Roadmap for osu!Radio
+## Roadmap for osu!Radio
 
 - [ ] Speed control (with custom speed)
 - [ ] Custom resolution
