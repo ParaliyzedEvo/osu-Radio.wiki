@@ -1,6 +1,6 @@
 ## Roadmap for osu!Radio
 
-- [ ] Speed control (with custom speed)
+- [x] Speed control (with custom speed)
 - [ ] Custom resolution
 - [ ] Add export feature
 - [ ] Add custom .mp3's
