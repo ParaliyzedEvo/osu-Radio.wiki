@@ -1,7 +1,7 @@
 ## Roadmap for osu!Radio
 
 - [x] Speed control (with custom speed)
-- [ ] Custom resolution
+- [x] Custom resolution
 - [ ] Add export feature
 - [ ] Add custom .mp3's
 - [ ] After shuffle, song currently playing should be at the top of index
