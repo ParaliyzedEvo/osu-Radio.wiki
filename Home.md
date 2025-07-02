@@ -2,6 +2,7 @@
 
 - [x] Speed control (with custom speed)
 - [x] Custom resolution
+- [x] Change icons to https://pictogrammers.com/library/mdi/
 - [ ] Add export feature
 - [ ] Add custom .mp3's
 - [ ] After shuffle, song currently playing should be at the top of index
