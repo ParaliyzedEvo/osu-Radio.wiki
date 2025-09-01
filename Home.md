@@ -5,8 +5,12 @@
 - [x] Change icons to https://pictogrammers.com/library/mdi/
 - [x] Add export feature
 - [x] Add custom .mp3's
-- [ ] Change no cache found msg when folder changes
-- [ ] When prompt shows up that theres no cache, import custom songs if in folder
+- [x] Change no cache found msg when folder changes
+- [x] When prompt shows up that theres no cache, import custom songs if in folder
+- [x] When updating app, it get rids of the custom songs folder
+- [x] Fix select all button (when select all botton selects all songs, you cant deselect it)
+- [x] Add slider to change brightness of background
+- [x] Add option to export as a zip or rar
 - [ ] Add custom songs via yt-dlp
 - [ ] After shuffle, song currently playing should be at the top of index
 - [ ] Save shuffle index plus what song was playing plus where we are on the song
