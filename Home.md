@@ -11,7 +11,7 @@
 - [x] Fix select all button (when select all botton selects all songs, you cant deselect it)
 - [x] Add slider to change brightness of background
 - [ ] Add option to export as a zip or rar
-- [ ] Add custom songs via yt-dlp
+- [x] Add custom songs via yt-dlp
 - [ ] After shuffle, song currently playing should be at the top of index
 - [ ] Save shuffle index plus what song was playing plus where we are on the song
 - [ ] Add button on top to make the index reset to the original
