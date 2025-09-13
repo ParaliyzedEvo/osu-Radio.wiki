@@ -10,7 +10,7 @@
 - [x] When updating app, it doesnt get rid of the custom songs folder
 - [x] Fix select all button (when select all botton selects all songs, you cant deselect it)
 - [x] Add slider to change brightness of background
-- [ ] Add option to export as a zip or rar
+- [x] Add option to export as a zip or rar 
 - [x] Add custom songs via yt-dlp
 - [ ] After shuffle, song currently playing should be at the top of index
 - [ ] Save shuffle index plus what song was playing plus where we are on the song
