@@ -12,7 +12,14 @@
 - [x] Add slider to change brightness of background
 - [x] Add option to export as a zip or rar 
 - [x] Add custom songs via yt-dlp
+- [ ] Fix audio ui when nc/dt toggle is off (not using ffmpeg and fix speed positioning issues/seekbar labels)
+- [ ] Grey out or hide brightness slider when video is disabled
+- [ ] Fix exporting (check boxes and zips)
+- [ ] Fix volume percentage (ui fix)
 - [ ] Auto update yt-dlp
+- [ ] Import from song name/spotify (yt-search)
+- [ ] Import audio files from a folder
+- [ ] Volume nomralization
 - [ ] Import audio files from a folder
 - [ ] Fix index
 - [ ] After shuffle, song currently playing should be at the top of index
