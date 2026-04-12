@@ -16,6 +16,7 @@
 - [x] Grey out or hide brightness slider when video is disabled
 - [x] Fix exporting (check boxes and zips)
 - [x] Fix volume percentage (ui fix)
+- [x] Add lazer map support
 - [ ] Auto update yt-dlp
 - [ ] Import from song name/spotify (yt-search)
 - [ ] Import audio files from a folder
@@ -27,4 +28,3 @@
 - [ ] Map backgrounds and add windows detection for songs
 - [ ] Playlist system
 - [ ] Add a way to have collections in osu!Radio
-- [ ] Add lazer map support
