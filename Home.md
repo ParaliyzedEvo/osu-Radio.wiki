@@ -22,6 +22,7 @@
 - [ ] Import from song name/spotify (yt-search)
 - [ ] Import audio files from a folder
 - [ ] Volume nomralization
+- [ ] Add Discord RPC
 - [ ] After shuffle, song currently playing should be at the top of index
 - [ ] Save shuffle index plus what song was playing plus where we are on the song
 - [ ] Add button on top to make the index reset to the original
