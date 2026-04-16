@@ -18,6 +18,8 @@
 - [x] Fix volume percentage (ui fix)
 - [x] Add lazer map support
 - [x] Fix index
+- [ ] ADD LOGGING
+- [ ] Fix seeking (seeking when paused)
 - [ ] Auto update yt-dlp
 - [ ] Import from song name/spotify (yt-search)
 - [ ] Import audio files from a folder
