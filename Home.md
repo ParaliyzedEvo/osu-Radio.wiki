@@ -33,3 +33,4 @@
 - [ ] Map backgrounds and add windows detection for songs
 - [ ] Playlist system
 - [ ] Add a way to have collections in osu!Radio
+- [ ] New design
