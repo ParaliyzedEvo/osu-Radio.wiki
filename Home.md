@@ -19,7 +19,7 @@
 - [x] Add lazer map support
 - [x] Fix index
 - [x] Make updater have prompt
-- [ ] ADD LOGGING
+- [x] ADD LOGGING
 - [ ] Fix seeking (seeking when paused)
 - [ ] Auto update yt-dlp
 - [ ] Import from song name/spotify (yt-search)
