@@ -20,7 +20,7 @@
 - [x] Fix index
 - [x] Make updater have prompt
 - [x] ADD LOGGING
-- [ ] Fix seeking (seeking when paused)
+- [x] Fix seeking (seeking when paused)
 - [ ] Auto update yt-dlp
 - [ ] Import from song name/spotify (yt-search)
 - [ ] Import audio files from a folder
