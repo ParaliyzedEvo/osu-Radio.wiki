@@ -31,6 +31,8 @@
 - [ ] Save shuffle index plus what song was playing plus where we are on the song
 - [ ] Add button on top to make the index reset to the original
 - [ ] Map backgrounds and add windows detection for songs
+- [ ] Refractor pt 2
+- [ ] Optimize
 - [ ] Playlist system
 - [ ] Add a way to have collections in osu!Radio
 - [ ] New design
