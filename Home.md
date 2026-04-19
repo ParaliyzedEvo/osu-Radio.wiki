@@ -33,6 +33,7 @@
 - [ ] Map backgrounds and add windows detection for songs
 - [ ] Refractor pt 2
 - [ ] Optimize
+- [ ] Render triangles (background)
 - [ ] Playlist system
 - [ ] Add a way to have collections in osu!Radio
 - [ ] New design
