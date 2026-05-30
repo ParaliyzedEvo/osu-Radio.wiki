@@ -25,7 +25,7 @@
 - [ ] Import from song name/spotify (yt-search)
 - [ ] Import audio files from a folder
 - [ ] Volume nomralization
-- [ ] Add Discord RPC
+- [ ] Add discord RPC with last.fm
 - [ ] Move ffmpeg to background thread
 - [ ] After shuffle, song currently playing should be at the top of index
 - [ ] Save shuffle index plus what song was playing plus where we are on the song
