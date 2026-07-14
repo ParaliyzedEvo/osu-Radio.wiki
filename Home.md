@@ -23,7 +23,7 @@
 - [x] Fix seeking (seeking when paused)
 - [x] Add separate ffmpeg binaries for macos
 - [ ] Fix importing beatmap sets having mutiple audio
-- [ ] Default output option
+- [ ] Default audio output option
 - [ ] Add log button
 - [ ] Add discord RPC with last.fm
 - [ ] Auto update yt-dlp
