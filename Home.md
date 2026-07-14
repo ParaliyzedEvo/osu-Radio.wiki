@@ -34,7 +34,7 @@
 - [ ] [Media detection on all platforms if possible](https://github.com/ParaliyzedEvo/osu-Radio/issues/27)
 - [ ] [After shuffle, song currently playing should be at the top of index](https://github.com/ParaliyzedEvo/osu-Radio/issues/28)
 - [ ] [Save shuffle index plus what song was playing plus where we are on the song](https://github.com/ParaliyzedEvo/osu-Radio/issues/29)
-- [ ] [Add button on top to make the index reset to the original](https://github.com/ParaliyzedEvo/osu-Radio/issues/30)
+- [x] [Add button on top to make the index reset to the original](https://github.com/ParaliyzedEvo/osu-Radio/issues/30)
 - [ ] [Map backgrounds and add windows detection for songs](https://github.com/ParaliyzedEvo/osu-Radio/issues/31)
 - [ ] [Refractor pt 2](https://github.com/ParaliyzedEvo/osu-Radio/issues/32)
 - [ ] [Optimize](https://github.com/ParaliyzedEvo/osu-Radio/issues/33)
