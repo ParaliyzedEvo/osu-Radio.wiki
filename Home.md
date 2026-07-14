@@ -21,6 +21,7 @@
 - [x] Make updater have prompt
 - [x] ADD LOGGING
 - [x] Fix seeking (seeking when paused)
+- [x] Add separate ffmpeg binaries for macos
 - [ ] Auto update yt-dlp
 - [ ] Import from song name/spotify (yt-search)
 - [ ] Import audio files from a folder
