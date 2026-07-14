@@ -22,23 +22,23 @@
 - [x] ADD LOGGING
 - [x] Fix seeking (seeking when paused)
 - [x] Add separate ffmpeg binaries for macos
-- [ ] Fix importing beatmap sets having mutiple audio
-- [ ] Default audio output option
-- [ ] Add log button
-- [ ] Add discord RPC with last.fm
-- [ ] Auto update yt-dlp
-- [ ] Import from song name/spotify (yt-search)
-- [ ] Import audio files from a folder
-- [ ] Volume nomralization
-- [ ] Move ffmpeg to background thread
-- [ ] Media detection on all platforms if possible
-- [ ] After shuffle, song currently playing should be at the top of index
-- [ ] Save shuffle index plus what song was playing plus where we are on the song
-- [ ] Add button on top to make the index reset to the original
-- [ ] Map backgrounds and add windows detection for songs
-- [ ] Refractor pt 2
-- [ ] Optimize
-- [ ] Render triangles (background)
-- [ ] Playlist system
-- [ ] Add a way to have collections in osu!Radio
-- [ ] New design
+- [ ] [Fix importing beatmap sets having mutiple audio](https://github.com/ParaliyzedEvo/osu-Radio/issues/18)
+- [ ] [Default audio output option](https://github.com/ParaliyzedEvo/osu-Radio/issues/19)
+- [ ] [Add log button](https://github.com/ParaliyzedEvo/osu-Radio/issues/20)
+- [ ] [Add discord RPC with last.fm](https://github.com/ParaliyzedEvo/osu-Radio/issues/21)
+- [ ] [Auto update yt-dlp](https://github.com/ParaliyzedEvo/osu-Radio/issues/22)
+- [ ] [Import from song name/spotify (yt-search)](https://github.com/ParaliyzedEvo/osu-Radio/issues/23)
+- [ ] [Import audio files from a folder](https://github.com/ParaliyzedEvo/osu-Radio/issues/24)
+- [ ] [Volume nomralization](https://github.com/ParaliyzedEvo/osu-Radio/issues/25)
+- [ ] [Move ffmpeg to background thread](https://github.com/ParaliyzedEvo/osu-Radio/issues/26)
+- [ ] [Media detection on all platforms if possible](https://github.com/ParaliyzedEvo/osu-Radio/issues/27)
+- [ ] [After shuffle, song currently playing should be at the top of index](https://github.com/ParaliyzedEvo/osu-Radio/issues/28)
+- [ ] [Save shuffle index plus what song was playing plus where we are on the song](https://github.com/ParaliyzedEvo/osu-Radio/issues/29)
+- [ ] [Add button on top to make the index reset to the original](https://github.com/ParaliyzedEvo/osu-Radio/issues/30)
+- [ ] [Map backgrounds and add windows detection for songs](https://github.com/ParaliyzedEvo/osu-Radio/issues/31)
+- [ ] [Refractor pt 2](https://github.com/ParaliyzedEvo/osu-Radio/issues/32)
+- [ ] [Optimize](https://github.com/ParaliyzedEvo/osu-Radio/issues/33)
+- [ ] [Render triangles (background)](https://github.com/ParaliyzedEvo/osu-Radio/issues/34)
+- [ ] [Playlist system](https://github.com/ParaliyzedEvo/osu-Radio/issues/35)
+- [ ] [Add a way to have collections in osu!Radio](https://github.com/ParaliyzedEvo/osu-Radio/issues/36)
+- [ ] [New design](https://github.com/ParaliyzedEvo/osu-Radio/issues/37)
