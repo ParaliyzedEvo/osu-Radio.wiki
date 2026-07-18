@@ -22,7 +22,7 @@
 - [x] ADD LOGGING
 - [x] Fix seeking (seeking when paused)
 - [x] Add separate ffmpeg binaries for macos
-- [ ] [Fix importing beatmap sets having mutiple audio](https://github.com/ParaliyzedEvo/osu-Radio/issues/18)
+- [x] [Fix importing beatmap sets having mutiple audio](https://github.com/ParaliyzedEvo/osu-Radio/issues/18)
 - [ ] [Default audio output option](https://github.com/ParaliyzedEvo/osu-Radio/issues/19)
 - [ ] [Add log button](https://github.com/ParaliyzedEvo/osu-Radio/issues/20)
 - [ ] [Fix multiple UI/UX issues for lazer importing and lazer handling in general](https://github.com/ParaliyzedEvo/osu-Radio/issues/38)
