@@ -25,7 +25,7 @@
 - [ ] [Fix importing beatmap sets having mutiple audio](https://github.com/ParaliyzedEvo/osu-Radio/issues/18)
 - [ ] [Default audio output option](https://github.com/ParaliyzedEvo/osu-Radio/issues/19)
 - [ ] [Add log button](https://github.com/ParaliyzedEvo/osu-Radio/issues/20)
-- [ ] Fix multiple UI/UX issues for lazer importing and lazer handling in general
+- [ ] [Fix multiple UI/UX issues for lazer importing and lazer handling in general](https://github.com/ParaliyzedEvo/osu-Radio/issues/38)
 - [ ] [Add discord RPC with last.fm](https://github.com/ParaliyzedEvo/osu-Radio/issues/21)
 - [ ] [Auto update yt-dlp](https://github.com/ParaliyzedEvo/osu-Radio/issues/22)
 - [ ] [Import from song name/spotify (yt-search)](https://github.com/ParaliyzedEvo/osu-Radio/issues/23)
