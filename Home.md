@@ -24,7 +24,7 @@
 - [x] Add separate ffmpeg binaries for macos
 - [x] [Fix importing beatmap sets having mutiple audio](https://github.com/ParaliyzedEvo/osu-Radio/issues/18)
 - [ ] [Default audio output option](https://github.com/ParaliyzedEvo/osu-Radio/issues/19)
-- [ ] [Add log button](https://github.com/ParaliyzedEvo/osu-Radio/issues/20)
+- [x] [Add log button](https://github.com/ParaliyzedEvo/osu-Radio/issues/20)
 - [x] [Fix multiple UI/UX issues for lazer importing and lazer handling in general](https://github.com/ParaliyzedEvo/osu-Radio/issues/38)
 - [ ] [Add discord RPC with last.fm](https://github.com/ParaliyzedEvo/osu-Radio/issues/21)
 - [ ] [Auto update yt-dlp](https://github.com/ParaliyzedEvo/osu-Radio/issues/22)
